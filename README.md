@@ -218,6 +218,4 @@ Rental management system for bookings, vehicle selection, and summary generation
 </details>
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ginguan&layout=compact&show_icons=true)](https://github.com/ginguan/github-readme-stats)
-
 
