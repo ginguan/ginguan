@@ -1,8 +1,8 @@
-# Hi, I’m Gin.
+# Gin Guan
 
-I’m a **full-stack engineer** based in Vancouver. I specialize in building React interfaces with TypeScript and backend APIs with Node.js and Kotlin.
+**Full-stack software engineer** based in Vancouver, BC, specializing in developer platforms and workflow automation. Experience includes self-service infrastructure provisioning at **Electronic Arts** and frontend architecture for **Bille’s** web and mobile scheduling platform.
 
-At **Electronic Arts**, I build developer platforms for infrastructure provisioning and AI-assisted service onboarding. Previously, I built web and mobile scheduling software at **Bille**.
+**Core technologies** · TypeScript, React, React Native, Node.js, Kotlin, Temporal, PostgreSQL
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/Gin-Six-Still.png">
@@ -11,19 +11,22 @@ At **Electronic Arts**, I build developer platforms for infrastructure provision
 
 [Still illustration](assets/Gin-Six-Still.png) · [Animation](assets/Gin-Six.gif)
 
-## Selected engineering work
+## Professional Experience
 
-### Electronic Arts · Developer platforms
+### Electronic Arts
 
-- **Self-service provisioning** — Owned the provisioning dashboard end to end, from the initial UI to the Temporal workflows behind it. Replaced manual provisioning with self-service resource creation, cloning, and deletion, including live status updates and retries for failed operations.
-- **AI-assisted service onboarding** — Built an AI-assisted toolchain that generates React components for new service integrations, with human review before release.
-- **Design system** — Designed and maintained the component APIs for a shared React and TypeScript library, standardizing UI patterns across developer tools.
+- Owned end-to-end delivery of a **self-service dashboard** that automated infrastructure provisioning. Built Temporal workflows for resource creation, cloning, and deletion. Added real-time lifecycle tracking and retry controls for failed operations.
+- Developed an **AI-assisted toolchain** for service onboarding that generates React components for engineering review before release.
+- Defined and maintained component APIs for a shared **React and TypeScript design system**, standardizing UI patterns across developer tools.
 
-### Bille · Scheduling platform
+### Bille
 
-- **Web and mobile** — Architected the React and React Native frontends, defining the component hierarchy, state management, and API contracts with the backend.
-- **Calendar integrations** — Integrated Google Calendar and Microsoft 365 with the scheduling platform, replacing periodic polling with webhook-driven synchronization.
+- Architected the **React and React Native frontends** for Bille’s scheduling platform. Defined the component hierarchy, state management strategy, and API contracts across web and mobile clients.
+- Delivered **Google Calendar and Microsoft 365 integrations**, replacing periodic polling with webhook-driven synchronization.
 
 ---
 
-Other work includes a Kotlin documentation generator for REST and gRPC APIs and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), a workbench for evaluating AI responses against source passages.
+**Additional Projects**
+
+- Built a Kotlin documentation generator for REST and gRPC APIs.
+- Developed [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench) for evaluating AI responses against source passages and recording independent reviews in PostgreSQL.
