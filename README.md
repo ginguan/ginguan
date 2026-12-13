@@ -1,26 +1,28 @@
-# Hi, I'm Gin
+# Hi, I’m Gin.
 
-Full-stack engineer in Vancouver. I build developer tools, reliable workflows, and integrations.
+**Full-Stack Software Engineer** · Vancouver
 
-![Gin's Engineering Universe — five connected engineering districts](assets/engineering-universe.svg)
+I build software systems, AI workflows, and developer tools that turn complex processes into simple, reliable experiences.
 
-## Explore the universe
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/Gin-Six-Still.png">
+  <img src="assets/Gin-Six.gif" width="810" alt="Gin types on her laptop. Signals travel along paths to six buildings in a mountain village as a waterwheel turns and a stream flows under a stone bridge.">
+</picture>
 
-| District | Engineering experience |
-| --- | --- |
-| Infrastructure | EA self-service provisioning: create, delete, clone, Temporal workflows and lifecycle tests. |
-| AI Research | AI-assisted UI migration and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), a local human review workbench. |
-| Integrations | Bille: Google Calendar and Microsoft 365 integrations; polling to webhooks. |
-| Developer Workshop | Kotlin README Generator for REST and gRPC documentation. |
-| Creative Studio | [Animated product showcase](https://github.com/ginguan/UI_Practice) and [Movie Award](https://github.com/ginguan/Movie_Award). |
+[Still illustration](assets/Gin-Six-Still.png) · [Animation](assets/Gin-Six.gif)
 
-## Featured project — Evidence Desk
+## Around town
 
-[![Evidence Desk workflow](https://raw.githubusercontent.com/ginguan/AnnotationWorkbench/main/docs/Evidence-Desk-Workflow.gif)](https://github.com/ginguan/AnnotationWorkbench)
+- **Automation Workshop** — I built self-service tools to create, clone and delete resources at EA using Temporal workflows and lifecycle tests.
+- **Data Observatory** — [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench) preserves review history in PostgreSQL. Each review stays intact when people resolve a disagreement.
+- **AI Studio** — I worked on AI-assisted UI migration.
+- **Design Atelier** — I built an [animated product showcase](https://github.com/ginguan/UI_Practice) with React components and a [movie nomination app](https://github.com/ginguan/Movie_Award).
+- **Integration Station** — I connected Google Calendar and Microsoft 365 at Bille and switched from polling to webhooks.
+- **Evidence Lab** — In [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), reviewers independently annotate the passages behind an AI answer. A human adjudicator resolves disagreements.
 
-Independent reviews, human adjudication, immutable PostgreSQL records and reproducible review-routing experiments.
+[Watch the Evidence Desk workflow](https://github.com/ginguan/AnnotationWorkbench/blob/main/docs/Evidence-Desk-Workflow.gif) · [Explore review routing experiments](https://github.com/ginguan/AnnotationWorkbench/blob/main/docs/REVIEW-ROUTING-EVALUATION.md)
 
-[LinkedIn](https://www.linkedin.com/in/ginguan/)
+I also built a Kotlin README generator for REST and gRPC documentation.
 
 ## Earlier projects
 
