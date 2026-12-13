@@ -1,16 +1,24 @@
 # Hi, I'm Gin
 
-I'm a full-stack engineer in Vancouver. I build tools that help developers set up services, automate manual steps, and see what happens when a workflow fails.
+Full-stack engineer in Vancouver. I build developer tools, reliable workflows, and integrations.
 
-## What I work on
+![Gin's Engineering Universe — five connected engineering districts](assets/engineering-universe.svg)
 
-- **Self-service provisioning.** At Electronic Arts, I helped build a provisioning dashboard from scratch and owned its create, delete, and clone flows. I also implemented Temporal workflows and workers for service provisioning and wrote tests for resource lifecycle behavior.
-- **Developer tooling.** I built an AI-assisted migration toolchain that extracts typed UI specs, generates React components, and compares generated pages against the originals so engineers can review what changed.
-- **Product integrations.** At Bille, I built Google Calendar and Microsoft 365 integrations and moved calendar sync from polling to webhooks.
+## Explore the universe
 
-## Side project
+| District | Engineering experience |
+| --- | --- |
+| Infrastructure | EA self-service provisioning: create, delete, clone, Temporal workflows and lifecycle tests. |
+| AI Research | AI-assisted UI migration and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), a local human review workbench. |
+| Integrations | Bille: Google Calendar and Microsoft 365 integrations; polling to webhooks. |
+| Developer Workshop | Kotlin README Generator for REST and gRPC documentation. |
+| Creative Studio | [Animated product showcase](https://github.com/ginguan/UI_Practice) and [Movie Award](https://github.com/ginguan/Movie_Award). |
 
-- **README Generator:** A Kotlin tool that extracts information from REST and gRPC code and uses a local model to draft API documentation and Mermaid diagrams.
+## Featured project — Evidence Desk
+
+[![Evidence Desk workflow](https://raw.githubusercontent.com/ginguan/AnnotationWorkbench/main/docs/Evidence-Desk-Workflow.gif)](https://github.com/ginguan/AnnotationWorkbench)
+
+Independent reviews, human adjudication, immutable PostgreSQL records and reproducible review-routing experiments.
 
 [LinkedIn](https://www.linkedin.com/in/ginguan/)
 
