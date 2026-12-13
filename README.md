@@ -1,6 +1,8 @@
 # Hi, I’m Gin.
 
-I’m a **full-stack engineer** based in Vancouver. At **Electronic Arts**, I build tools that help engineers set up services and manage infrastructure. Before that, I built web and mobile scheduling apps at **Bille**.
+I’m a **full-stack engineer** based in Vancouver. I specialize in building React interfaces with TypeScript and backend APIs with Node.js and Kotlin.
+
+At **Electronic Arts**, I build developer platforms for infrastructure provisioning and AI-assisted service onboarding. Previously, I built web and mobile scheduling software at **Bille**.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/Gin-Six-Still.png">
@@ -9,19 +11,19 @@ I’m a **full-stack engineer** based in Vancouver. At **Electronic Arts**, I bu
 
 [Still illustration](assets/Gin-Six-Still.png) · [Animation](assets/Gin-Six.gif)
 
-## Selected work
+## Selected engineering work
 
 ### Electronic Arts · Developer platforms
 
-- **Self-service provisioning** — I built a dashboard and Temporal workflows that let engineers create, clone, and delete resources. Teams can track progress and retry failed operations from the same screen.
-- **AI-assisted service onboarding** — When teams add a new service, the tools I built generate React components for engineers to review before release.
-- **Shared UI components** — I designed and maintained the APIs for a shared library of React components written in TypeScript.
+- **Self-service provisioning** — Owned the provisioning dashboard end to end, from the initial UI to the Temporal workflows behind it. Replaced manual provisioning with self-service resource creation, cloning, and deletion, including live status updates and retries for failed operations.
+- **AI-assisted service onboarding** — Built an AI-assisted toolchain that generates React components for new service integrations, with human review before release.
+- **Design system** — Designed and maintained the component APIs for a shared React and TypeScript library, standardizing UI patterns across developer tools.
 
-### Bille · Web and mobile scheduling
+### Bille · Scheduling platform
 
-- **Scheduling apps** — I designed the frontend architecture for Bille’s web and mobile apps using React and React Native.
-- **Calendar sync** — I integrated Google Calendar and Microsoft 365 with Bille. I replaced periodic polling with webhooks so calendar changes could trigger updates directly.
+- **Web and mobile** — Architected the React and React Native frontends, defining the component hierarchy, state management, and API contracts with the backend.
+- **Calendar integrations** — Integrated Google Calendar and Microsoft 365 with the scheduling platform, replacing periodic polling with webhook-driven synchronization.
 
 ---
 
-Other projects include a Kotlin documentation generator for REST and gRPC APIs and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), where reviewers check AI answers against source passages.
+Other work includes a Kotlin documentation generator for REST and gRPC APIs and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), a workbench for evaluating AI responses against source passages.
