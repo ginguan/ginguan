@@ -1,8 +1,6 @@
 # Hi, I’m Gin.
 
-**Full-Stack Software Engineer** · Vancouver
-
-I build software systems, AI workflows, and developer tools that turn complex processes into simple, reliable experiences.
+I’m a **full-stack software engineer** based in Vancouver. I build developer tools and integrations, from self-service infrastructure at EA to calendar sync at Bille.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/Gin-Six-Still.png">
@@ -11,15 +9,16 @@ I build software systems, AI workflows, and developer tools that turn complex pr
 
 [Still illustration](assets/Gin-Six-Still.png) · [Animation](assets/Gin-Six.gif)
 
-## Around town
+## Selected work
 
-- **Automation Workshop** — I built self-service tools to create, clone and delete resources at EA using Temporal workflows and lifecycle tests.
-- **Data Observatory** — [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench) preserves review history in PostgreSQL. Each review stays intact when people resolve a disagreement.
-- **AI Studio** — I worked on AI-assisted UI migration.
-- **Design Atelier** — I build interactive interfaces with React components and animation.
-- **Integration Station** — I connected Google Calendar and Microsoft 365 at Bille and switched from polling to webhooks.
-- **Evidence Lab** — In [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), reviewers independently annotate the passages behind an AI answer. A human adjudicator resolves disagreements.
+### EA · Self-service infrastructure provisioning
 
-[Watch the Evidence Desk workflow](https://github.com/ginguan/AnnotationWorkbench/blob/main/docs/Evidence-Desk-Workflow.gif) · [Explore review routing experiments](https://github.com/ginguan/AnnotationWorkbench/blob/main/docs/REVIEW-ROUTING-EVALUATION.md)
+I built workflows that let teams create, clone, and delete infrastructure resources on their own. I used Temporal to coordinate these operations and wrote tests covering the resource lifecycle.
 
-I also built a Kotlin README generator for REST and gRPC documentation.
+### Bille · Calendar synchronization
+
+I integrated Google Calendar and Microsoft 365 with Bille. I replaced periodic polling with webhooks so calendar changes could trigger a sync without waiting for the next scheduled check.
+
+---
+
+I also built a Kotlin documentation generator for REST and gRPC APIs and [Evidence Desk](https://github.com/ginguan/AnnotationWorkbench), a workbench for checking AI answers against source passages.
