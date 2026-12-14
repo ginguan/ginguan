@@ -9,8 +9,6 @@
   <img src="assets/Gin-Gouache.gif" width="810" alt="Gin types on her laptop. Signals travel along paths to six buildings in a mountain village as a waterwheel turns and a stream flows under a stone bridge.">
 </picture>
 
-[Still illustration](assets/Gin-Gouache-Still.png) · [Animation](assets/Gin-Gouache.gif)
-
 ## Professional Experience
 
 ### Electronic Arts
